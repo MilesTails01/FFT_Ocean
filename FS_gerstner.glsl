@@ -7,7 +7,7 @@ out vec4 FragColor;
 uniform float aspect;
 uniform float time;
 
-const float PI			= 3.14159265359;
+const float PI			= 3;
 const float AMPLITUDE	= 0.5;
 const float STEEPNESS	= 5.0;
 const float GRAVITY		= 9.81;
